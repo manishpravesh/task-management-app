@@ -1,0 +1,26 @@
+# Root ignores for full-stack repo
+
+# Dependencies
+**/node_modules/
+
+# Build outputs
+**/dist/
+**/dist-ssr/
+
+# Logs
+**/*.log
+logs/
+
+# Local env
+**/.env
+
+# Coverage
+**/coverage/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Prisma generated
+backend/src/generated/prisma/
